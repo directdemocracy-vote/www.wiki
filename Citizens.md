@@ -16,7 +16,7 @@ Rue du Levant 2
 L'Isle
 
 # Jair Bolsonaro
-![](https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/jair-bolsonaro.jpg)
+[picture](https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/jair-bolsonaro.jpg)
 Rue des Tigneuses 7
 L'Isle
 
