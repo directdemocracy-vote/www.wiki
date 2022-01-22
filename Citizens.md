@@ -5,7 +5,7 @@ Chemin de la planche 3
 
 Boussens
 
-**Window 10 - Chrome**
+**Window 10 - Firefox**
 
 # Joe Biden
 <img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/joe-biden.jpg" height="300">
@@ -23,7 +23,7 @@ Grand-rue 12
 
 Bottens
 
-**Windows 10 - Firefox**
+**Windows 10 - Chrome**
 
 # Emmanuel macron
 <img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/emmanuel-macron.jpg" height="300">
