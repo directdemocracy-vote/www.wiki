@@ -43,6 +43,6 @@ Avenue du Grammont 22, Lausanne
 # Ignazio Cassis
 <img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/ignazio-cassis.jpg" height="300">
 
-Rue de la Louve 6, Lausanne
+Avenue Louis-Ruchonet 5, Lausanne
 
-**Android - App**
+**Android - Opera**
