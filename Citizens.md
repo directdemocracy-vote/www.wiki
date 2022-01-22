@@ -39,3 +39,10 @@ Rue des Tigneuses 7, L'Isle
 Avenue du Grammont 22, Lausanne
 
 **Android - Chrome**
+
+# Ignazio Cassis
+<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/ignazio-cassis.jpg" height="300">
+
+Rue de la Louve 6, Lausanne
+
+**Android app**
