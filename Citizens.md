@@ -1,0 +1,23 @@
+# Владимир Путин (Vladimir Putin)
+Chemin de la planche 3
+Boussens
+
+# Joe Biden
+Route de Mex 16
+Sullens
+
+# 习近平 (Xi Jingping) 
+Grand-rue 12
+Bottens
+
+# Emmanuel macron
+Rue du Levant 2
+L'Isle
+
+# Jair Bolsonaro
+Rue des Tigneuses 7
+L'Isle
+
+# Boris Johnson
+Avenue du Grammont 22
+Lausanne
