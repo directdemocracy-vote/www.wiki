@@ -16,8 +16,8 @@ Sullens
 
 **Windows 10 - Edge**
 
-# 习近平 (Xi Jingping) 
-<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/xi-jingping.jpg" height="300">
+# 习近平 (Xi Jinping) 
+<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/xi-jinping.jpg" height="300">
 
 Grand-rue 12
 
