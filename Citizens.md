@@ -45,4 +45,4 @@ Avenue du Grammont 22, Lausanne
 
 Rue de la Louve 6, Lausanne
 
-**Android app**
+**Android - App**
