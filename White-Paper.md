@@ -1,4 +1,4 @@
-# directdemocracy.vote: Let's Save the World!
+# directdemocracy.vote: Let's Make a Better World!
 
 Date: July 25th, 2023
 
