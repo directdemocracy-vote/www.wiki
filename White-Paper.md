@@ -21,7 +21,7 @@ This paper describes *directdemocracy.vote* from a conceptual, strategical and t
 
 ## Introduction
 
-When I will be a grand-father, my grand-children will ask me: "What did you do grandpa to save the world?".
+When I will be a grand-father, my grandchildren will ask me: "What did you do grandpa to save the world?".
 I will answer them: *[directdemocracy.vote](https://directdemocracy.vote)*.
 
 I believe that [direct democracy](https://en.wikipedia.org/wiki/Direct_democracy) is the best political system to address the challenges that the humanity is facing: global warming, biodiversity, overpopulation, human rights, peace and prosperity.
@@ -638,4 +638,4 @@ You certainly can help now to achieve such a bright future:
 - Vote!
 - Develop and run a trustee, a polling station, or an app!
 
-Your grand children will thank you for this.
+Your grandchildren will thank you for this.
