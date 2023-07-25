@@ -630,12 +630,12 @@ This self-feeding marketing will eventually outreach the whole planet.
 This project has the capability to have a real positive impact on the future of humanity and Earth.
 However, its success depends on the people living on this planet.
 You certainly can help now to achieve such a bright future:
-- Spread the word about *directdemocracy.vote*
-- Propose local referendums or petitions
-- Vote
-- Endorsing others
-- Participate as a trustee, a polling station, or an app provider
-- Participate to the democratic debates, etc.
+
+- Spread the word about *directdemocracy.vote*!
+- Propose local referendums or petitions!
+- Participate to the democratic debates!
+- Endorse others!
+- Vote!
+- Develop and run a trustee, a polling station, or an app!
+
 Your grand children will thank you for this.
-
-
