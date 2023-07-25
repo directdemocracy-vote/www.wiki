@@ -528,11 +528,6 @@ A perfect anonymous voting system doesn't exists.
 The system we propose has a number of minor shortcomings explained in this section.
 However, such limitations should not affect significantly the democratic process.
 
-### Necessity to Own a Smartphone
-
-People without a smartphone are unfortunately unable to vote.
-However today [a large percentage of the adult population has a such a device](https://en.wikipedia.org/wiki/List_of_countries_by_smartphone_penetration) and it is increasing every day.
-
 ### Dependency on Google and Apple
 
 Unfortunately, nowadays the vast majority of smartphones run either Google Android or Apple iOS proprietary systems which constitutes a strong dependency on the companies providing these devices.
@@ -540,6 +535,11 @@ We currently have no other choice than trusting these smartphones with respect t
 However, for users who are running their own rooted devices or alternative operating systems, we recommend them to have a spare cheap genuine Android smartphone that they could use only for running the trusted integrity checked *directdemocracy.vote* apps.
 In the future, the might be other hardware and software providers offering devices with integrity checks as an alternative to Google and Apple.
 Unlike Google and Apple, such new systems could be publicly audited from both a hardware and software point of view to guarantee they do not include any backdoor and thus would gain a better reputation.
+
+### Necessity to Have a Smartphone
+
+People without a smartphone are unfortunately unable to vote.
+However today [a large percentage of the adult population has a such a device](https://en.wikipedia.org/wiki/List_of_countries_by_smartphone_penetration) and it is increasing every day.
 
 ### Malicious Polling stations
 
