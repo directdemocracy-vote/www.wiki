@@ -626,3 +626,16 @@ This self-feeding marketing will eventually outreach the whole planet.
     3. Results Acknowledged and Applied
 
 ## Conclusion
+
+This project has the capability to have a real positive impact on the future of humanity and Earth.
+However, its success depends on the people living on this planet.
+You certainly can help now to achieve such a bright future:
+- Spread the word about *directdemocracy.vote*
+- Propose local referendums or petitions
+- Vote
+- Endorsing others
+- Participate as a trustee, a polling station, or an app provider
+- Participate to the democratic debates, etc.
+Your grand children will thank you for this.
+
+
