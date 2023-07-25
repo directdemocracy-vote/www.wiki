@@ -636,6 +636,7 @@ You certainly can help now to achieve such a bright future:
 - Participate to the democratic debates!
 - Endorse others!
 - Vote!
-- Develop and run a trustee, a polling station, or an app!
+- Develop and run a trustee, a polling station, a publisher or an app!
+- Force the rulers to respect the outcome of the referendums!
 
 Your grandchildren will thank you for this.
