@@ -1,3 +1,5 @@
+This page contains information about a few citizens for testing purposes only.
+
 # Владимир Путин (Vladimir Putin)
 <img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/pictures/vladimir-putin.jpg" height="300">
 
