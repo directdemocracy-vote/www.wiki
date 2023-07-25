@@ -431,8 +431,8 @@ Publishers could display the result of a petition by counting and listing the ci
 ## Voting
 This section describe the full voting process in details.
 
-### Regular Process
-The regular voting process is summarized on the following figure:
+### Process
+The voting process is summarized on the following figure:
 
 <img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/httpdocs/images/blind-vote.webp" alt="Voting Process"/>
 
@@ -528,6 +528,11 @@ A perfect anonymous voting system doesn't exists.
 The system we propose has a number of minor shortcomings explained in this section.
 However, such limitations should not affect significantly the democratic process.
 
+### Necessity to Own a Smartphone
+
+People without a smartphone are unfortunately unable to vote.
+However today [a large percentage of the adult population has a such a device](https://en.wikipedia.org/wiki/List_of_countries_by_smartphone_penetration) and it is increasing every day.
+
 ### Dependency on Google and Apple
 
 Unfortunately, nowadays the vast majority of smartphones run either Google Android or Apple iOS proprietary systems which constitutes a strong dependency on the companies providing these devices.
@@ -555,8 +560,8 @@ Any malicious participant could be spotted by other participants and its reputat
 
 It is not possible for a citizen to prove what they voted or sell their vote, unless the citizen sell their smartphone to some buyer after they acquired a high trust level.
 This is however unlikely to happen at large scale without being discovered.
-Also the sold citizen card could not get any further endorsement which will appear suspect after a while.
-That includes trustee endorsements which may happen on a regular time intervals.
+Also the sold citizen card could not get nor provide any further fair endorsement which will appear suspect after a while.
+That includes trustee endorsements which may happen on regular time intervals.
 When discovered, a citizen who sold his smartphone with access to their *directdemocracy.vote* app, is unlikely to get trusted again in the future.
 
 ## Implementation
