@@ -605,7 +605,7 @@ This self-feeding marketing will eventually outreach the whole planet.
 
 ## Roadmap
 
-1. First Municipal Referendum
+1. First Municipal Referendum:
     1.1 Participation Level Greater Than 50%
     1.2 Media Coverage
     1.3 Results Acknowledged and Applied
