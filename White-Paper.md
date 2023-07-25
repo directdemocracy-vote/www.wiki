@@ -2,7 +2,7 @@
 
 Date: July 25th, 2023
 
-Version: 0.0.2 (draft)
+Version: 0.0.2 (draft) 
 
 ## Abstract
 
@@ -424,7 +424,7 @@ This section describe the full voting process in details.
 ### Regular Process
 The regular voting process is summarized on the following figure:
 
-<img src="https://raw.githubusercontent.com/directdemocracy-vote/doc/master/blind-vote.webp" alt="Voting Process"/>
+<img src="https://raw.githubusercontent.com/directdemocracy-vote/www/master/httpdocs/images/blind-vote.webp" alt="Voting Process"/>
 
 #### Referendum Publication
 
